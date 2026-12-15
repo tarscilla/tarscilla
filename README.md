@@ -35,5 +35,14 @@ Iniciando a carreira na área da programação, graduanda em Sistemas da Informa
 
 ### 📊 Minhas Estatísticas 
 
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=tarscilla&layout=compact&bg_color=F1BFFB&border_color=F1BFFB&title_color=000&text_color=000)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tarscilla&layout=compact&langs_count=6&bg_color=F1BFFB&border_color=F1BFFB&title_color=000000&text_color=000000)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tarscilla&theme=transparent&bg_color=F1BFFB&border_color=F1BFFB&show_icons=true&icon_color=000&title_color=000&text_color=000&hide_title=true&hide=stars)
+
+
+### 📊 GitHub Overview
+
+<p align="center">
+  <a href="https://gitshine.com/stats/tarscilla">
+    <img src="https://gitshine.com/card/tarscilla" width="100%" alt="GitHub Stats"/>
+  </a>
+</p>
