@@ -9,40 +9,42 @@
 
 <section>
 <p align="justify">
-Iniciando a carreira na área da programação, graduanda em Sistemas da Informação pela Universidade de Excelência (UNEX), tendo maior afinidade com Front-end. Sou apaixonada por tecnologia e estou aprimorando minhas habilidades para me tornar uma desenvolvedora.
+Estudante de Sistemas de Informação na UNEX, apaixonada por tecnologia e desenvolvimento. Tenho maior afinidade com Front-end e estou constantemente aprimorando minhas habilidades por meio de projetos e novos aprendizados.
 </p>
 
 
 ### 💻 Skills 
 
-![HTML5](https://img.shields.io/badge/HTML5-F1BFFB?style=for-the-badge&logo=html5&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-F1BFFB?style=for-the-badge&logo=css3&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F1BFFB?style=for-the-badge&logo=javascript&logoColor=black)
+[![HTML5](https://img.shields.io/badge/HTML5-F1BFFB?style=for-the-badge&logo=html5&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-F1BFFB?style=for-the-badge&logo=css3&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F1BFFB?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-F1BFFB?style=for-the-badge&logo=python&logoColor=black)](https://www.python.org/)
 
 
-### 📝 Estudando
+### 📝 Aprendendo
 
-![Python](https://img.shields.io/badge/python-F1BFFB?style=for-the-badge&logo=python&logoColor=black)
-![C](https://img.shields.io/badge/C-F1BFFB?style=for-the-badge&logo=c&logoColor=black)
-![React](https://img.shields.io/badge/react-F1BFFB?style=for-the-badge&logo=react&logoColor=black)
+[![React](https://img.shields.io/badge/React-F1BFFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-F1BFFB?style=for-the-badge&logo=flutter&logoColor=black)](https://flutter.dev/)
 
 
 ### 📱 Redes 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F1BFFB?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/tarscilla-almeida/) 
-[![Instagram](https://img.shields.io/badge/-Instagram-F1BFFB?style=for-the-badge&logo=instagram&logoColor=black)](https://www.instagram.com/http_tace/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F1BFFB?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/tarscilla-almeida/)
+[![Instagram](https://img.shields.io/badge/Instagram-F1BFFB?style=for-the-badge&logo=instagram&logoColor=black)](https://www.instagram.com/http_tace/)
 [![X](https://img.shields.io/badge/X-F1BFFB?style=for-the-badge&logo=x&logoColor=black)](https://x.com/tarscillsa)
 
-### 📊 Minhas Estatísticas 
+### 📊 Stats
 
-![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tarscilla&layout=compact&langs_count=6&bg_color=F1BFFB&border_color=F1BFFB&title_color=000000&text_color=000000)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tarscilla&theme=transparent&bg_color=F1BFFB&border_color=F1BFFB&show_icons=true&icon_color=000&title_color=000&text_color=000&hide_title=true&hide=stars)
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=tarscilla&show_icons=true&theme=default&bg_color=F1BFFB&title_color=000000&text_color=000000&icon_color=000000&border_color=F1BFFB" width="40.8%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarscilla&theme=default&layout=compact&bg_color=F1BFFB&title_color=000000&text_color=000000&border_color=F1BFFB" width="31%"/>
+</p>
 
 
 ### 📊 GitHub Overview
 
-<p align="center">
+<p>
   <a href="https://gitshine.com/stats/tarscilla">
-    <img src="https://gitshine.com/card/tarscilla" width="100%" alt="GitHub Stats"/>
+    <img src="https://gitshine.com/card/tarscilla" width="72%" alt="GitHub Stats"/>
   </a>
 </p>
