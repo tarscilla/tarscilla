@@ -15,29 +15,29 @@ Estudante de Sistemas de Informação na UNEX, apaixonada por tecnologia e desen
 
 ### 💻 Skills 
 
-[![HTML5](https://img.shields.io/badge/HTML5-F1BFFB?style=for-the-badge&logo=html5&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-F1BFFB?style=for-the-badge&logo=css3&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F1BFFB?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-F1BFFB?style=for-the-badge&logo=python&logoColor=black)](https://www.python.org/)
+![HTML5](https://img.shields.io/badge/HTML5-F1BFFB?style=flat&logo=html5&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-F1BFFB?style=flat&logo=css3&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F1BFFB?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-F1BFFB?style=flat&logo=python&logoColor=black)
 
 
 ### 📝 Aprendendo
 
-[![React](https://img.shields.io/badge/React-F1BFFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Flutter](https://img.shields.io/badge/Flutter-F1BFFB?style=for-the-badge&logo=flutter&logoColor=black)](https://flutter.dev/)
+![React](https://img.shields.io/badge/React-F1BFFB?style=flat&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-F1BFFB?style=flat&logo=flutter&logoColor=black)
 
 
 ### 📱 Redes 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F1BFFB?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/tarscilla-almeida/)
-[![Instagram](https://img.shields.io/badge/Instagram-F1BFFB?style=for-the-badge&logo=instagram&logoColor=black)](https://www.instagram.com/http_tace/)
-[![X](https://img.shields.io/badge/X-F1BFFB?style=for-the-badge&logo=x&logoColor=black)](https://x.com/tarscillsa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F1BFFB?style=flat&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/tarscilla-almeida/)
+[![Instagram](https://img.shields.io/badge/Instagram-F1BFFB?style=flat&logo=instagram&logoColor=black)](https://www.instagram.com/http_tace/)
+[![X](https://img.shields.io/badge/X-F1BFFB?style=flat&logo=x&logoColor=black)](https://x.com/tarscillsa)
 
 ### 📊 Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=tarscilla&show_icons=true&theme=default&bg_color=F1BFFB&title_color=000000&text_color=000000&icon_color=000000&border_color=F1BFFB" width="40.8%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarscilla&theme=default&layout=compact&bg_color=F1BFFB&title_color=000000&text_color=000000&border_color=F1BFFB" width="31%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=tarscilla&show_icons=true&theme=default&bg_color=F1BFFB&title_color=000000&text_color=000000&icon_color=000000&border_color=F1BFFB" width="35%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarscilla&theme=default&layout=compact&bg_color=F1BFFB&title_color=000000&text_color=000000&border_color=F1BFFB" width="26.8%"/>
 </p>
 
 
@@ -45,6 +45,6 @@ Estudante de Sistemas de Informação na UNEX, apaixonada por tecnologia e desen
 
 <p>
   <a href="https://gitshine.com/stats/tarscilla">
-    <img src="https://gitshine.com/card/tarscilla" width="72%" alt="GitHub Stats"/>
+    <img src="https://gitshine.com/card/tarscilla" width="62%" alt="GitHub Stats"/>
   </a>
 </p>
